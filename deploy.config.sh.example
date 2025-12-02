@@ -1,0 +1,18 @@
+#!/bin/bash
+
+# Archivo de configuración para deployment
+# Copia este archivo a deploy.config.sh y ajusta los valores
+# NO subas deploy.config.sh al repositorio (está en .gitignore)
+
+# Credenciales del servidor
+export SERVER_USER="tu-usuario"
+export SERVER_HOST="tu-servidor.com"
+export SERVER_PATH="/var/www/besprone-design-system"
+export SERVER_PORT="22"
+
+# Configuración de PM2
+export PM2_APP_NAME="besprone-design-system"
+
+# Ambiente
+export NODE_ENV="production"
+
